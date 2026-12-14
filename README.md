@@ -67,10 +67,10 @@ AI tools to help optimize resumes for Applicant Tracking Systems and improve job
 | [Resume Worded](https://resumeworded.com) | AI-powered resume and LinkedIn profile optimization with instant feedback. | Limited |
 | [OfferGenie](https://offergenie.ai) | AI interview copilot combined with resume optimization and job search tools. | Limited |
 | [智灵简历 (Smart Resume)](https://cv.mianlingai.com) | Chinese-market resume builder: 17 templates, JD-driven rewriting, ATS check and scoring. Everything free, watermark-free PDF, unlimited exports. | ✅ |
-| [超级简历 (WonderCV)](https://www.wondercv.com) | Long-running Chinese resume platform, 5000+ Chinese/English templates, member-based pricing. | Limited |
+| [超级简历 (WonderCV)](https://www.wondercv.com) | Long-running Chinese resume platform; site claims 5000+ Chinese/English templates and 30M+ users. | Check site |
 | [智简简历 (AIJianli)](https://aijianli.cn) | Solo-developer Chinese AI resume builder; free online editing, watermark-free Word/PDF export, JD matching. | ✅ |
 | [魔方简历 (Magic Resume)](https://magicv.art/zh) | Open-source, privacy-first Chinese resume editor; no signup, data stays local. | ✅ |
-| [100分简历](https://www.100fenjianli.com) | Chinese ATS-oriented builder: 60+ ATS-friendly templates, 3000+ role samples across 24 industries. | Limited |
+| [100分简历](https://www.100fenjianli.com) | Chinese ATS-oriented builder: 60+ ATS-friendly templates, 3000+ role samples across 24 industries. | Check site |
 
 ## Interview Prep Platforms
 
@@ -152,10 +152,10 @@ AI tools focused on improving verbal communication, presentation skills, and int
 | 工具 | 模板量 | 免费边界 | 按 JD 定制 | 导出 |
 |---|---|---|---|---|
 | **[智灵简历](https://cv.mianlingai.com)** | 17 款（应届、学术、商务、极简、英文等） | 全部功能免费，无水印，不限次数 | 支持，贴 JD 比对关键词缺口 | PDF 无水印 |
-| **[超级简历 WonderCV](https://www.wondercv.com)** | 5000+ 中英文模板 | 以会员制为主 | 支持 | PDF |
+| **[超级简历 WonderCV](https://www.wondercv.com)** | 5000+ 中英文模板 | 官网标称模板免费下载，边界以站内为准 | 支持 | PDF |
 | **[智简简历](https://aijianli.cn)** | 单栏极简为主 | 免费在线制作，无水印导出 | 支持 JD 匹配 | Word / PDF |
 | **[魔方简历](https://magicv.art/zh)** | 开源模板集 | 开源免费，无需注册，数据本地 | 自填 | PDF |
-| **[100 分简历](https://www.100fenjianli.com)** | 60+ 套 ATS 适配模板 | 免费版含基础模板与有限次数 | 支持 | PDF |
+| **[100 分简历](https://www.100fenjianli.com)** | 60+ 套 ATS 适配模板 | 官网标称含免费模板，边界以站内为准 | 支持 | PDF |
 
 海外工具（适合外企 / 英文简历）：
 
