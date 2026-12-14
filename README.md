@@ -8,6 +8,10 @@ Whether you need real-time assistance during live interviews, want to practice w
 
 **Contributions welcome!** Please read the [contribution guidelines](CONTRIBUTING.md) first.
 
+**中文求职者**：国内简历工具的免费边界与对照表见中文专题篇 [国内 AI 简历工具怎么选](zh-resume-tools.md)。
+
+> Maintained by the 面灵 AI team. [MianLing AI](https://mianlingai.com) and [智灵简历 Smart Resume](https://cv.mianlingai.com) in this list are our own products; every other entry is an independent third party.
+
 ---
 
 <a name="english"></a>
@@ -62,6 +66,11 @@ AI tools to help optimize resumes for Applicant Tracking Systems and improve job
 | [Kickresume](https://kickresume.com) | AI resume builder with templates, cover letter generator, and website builder. | Limited |
 | [Resume Worded](https://resumeworded.com) | AI-powered resume and LinkedIn profile optimization with instant feedback. | Limited |
 | [OfferGenie](https://offergenie.ai) | AI interview copilot combined with resume optimization and job search tools. | Limited |
+| [智灵简历 (Smart Resume)](https://cv.mianlingai.com) | Chinese-market resume builder: 17 templates, JD-driven rewriting, ATS check and scoring. Everything free, watermark-free PDF, unlimited exports. | ✅ |
+| [超级简历 (WonderCV)](https://www.wondercv.com) | Long-running Chinese resume platform, 5000+ Chinese/English templates, member-based pricing. | Limited |
+| [智简简历 (AIJianli)](https://aijianli.cn) | Solo-developer Chinese AI resume builder; free online editing, watermark-free Word/PDF export, JD matching. | ✅ |
+| [魔方简历 (Magic Resume)](https://magicv.art/zh) | Open-source, privacy-first Chinese resume editor; no signup, data stays local. | ✅ |
+| [100分简历](https://www.100fenjianli.com) | Chinese ATS-oriented builder: 60+ ATS-friendly templates, 3000+ role samples across 24 industries. | Limited |
 
 ## Interview Prep Platforms
 
@@ -104,6 +113,8 @@ AI tools focused on improving verbal communication, presentation skills, and int
 
 无论你需要实时面试辅助、AI 模拟面试还是简历优化工具，这个列表都能为你提供帮助。
 
+> 国内简历工具的免费边界、模板量与导出实测口径，见专题篇 **[国内 AI 简历工具怎么选](zh-resume-tools.md)**（2026-12 核对）。
+
 ### 目录
 
 - [实时面试辅助工具](#实时面试辅助工具)
@@ -135,6 +146,18 @@ AI tools focused on improving verbal communication, presentation skills, and int
 - **[Yoodli](https://yoodli.ai)** - AI 演讲教练，帮助练习面试并改善表达能力。
 
 ### 简历优化与 ATS 工具
+
+国内求职常用的几款（免费边界按各官网 2026-12-14 表述）：
+
+| 工具 | 模板量 | 免费边界 | 按 JD 定制 | 导出 |
+|---|---|---|---|---|
+| **[智灵简历](https://cv.mianlingai.com)** | 17 款（应届、学术、商务、极简、英文等） | 全部功能免费，无水印，不限次数 | 支持，贴 JD 比对关键词缺口 | PDF 无水印 |
+| **[超级简历 WonderCV](https://www.wondercv.com)** | 5000+ 中英文模板 | 以会员制为主 | 支持 | PDF |
+| **[智简简历](https://aijianli.cn)** | 单栏极简为主 | 免费在线制作，无水印导出 | 支持 JD 匹配 | Word / PDF |
+| **[魔方简历](https://magicv.art/zh)** | 开源模板集 | 开源免费，无需注册，数据本地 | 自填 | PDF |
+| **[100 分简历](https://www.100fenjianli.com)** | 60+ 套 ATS 适配模板 | 免费版含基础模板与有限次数 | 支持 | PDF |
+
+海外工具（适合外企 / 英文简历）：
 
 - **[Jobscan](https://jobscan.co)** - 将简历与职位描述进行对比，提供 ATS 优化建议。
 - **[Teal](https://tealhq.com)** - AI 简历构建器和求职管理平台。
