@@ -62,6 +62,7 @@ AI tools to help optimize resumes for Applicant Tracking Systems and improve job
 | Tool | Description | Free Tier |
 |------|-------------|-----------|
 | [Jobscan](https://jobscan.co) | Compares your resume against job descriptions and provides ATS optimization suggestions. | Limited |
+| [Travaia Career OS](https://career.travaia.co/en) | Free multilingual resume and application-package builder with ATS-friendly templates, cover letters, occupation guides, application tracking and interview preparation. Manual editing/export free; optional AI credits metered. | ✅ |
 | [Teal](https://tealhq.com) | AI-powered resume builder, job tracker, and career management platform. | ✅ |
 | [Kickresume](https://kickresume.com) | AI resume builder with templates, cover letter generator, and website builder. | Limited |
 | [Resume Worded](https://resumeworded.com) | AI-powered resume and LinkedIn profile optimization with instant feedback. | Limited |
@@ -160,6 +161,7 @@ AI tools focused on improving verbal communication, presentation skills, and int
 海外工具（适合外企 / 英文简历）：
 
 - **[Jobscan](https://jobscan.co)** - 将简历与职位描述进行对比，提供 ATS 优化建议。
+- **[Travaia Career OS](https://career.travaia.co/zh)** - 免费多语言简历与求职申请材料制作工具，含 ATS 友好模板、求职信、职业指南、申请进度管理与面试准备；AI 功能为可选按量付费。
 - **[Teal](https://tealhq.com)** - AI 简历构建器和求职管理平台。
 - **[Kickresume](https://kickresume.com)** - AI 简历构建器，提供模板和求职信生成器。
 - **[Resume Worded](https://resumeworded.com)** - AI 驱动的简历和 LinkedIn 个人资料优化。
